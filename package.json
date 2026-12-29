@@ -1,0 +1,21 @@
+{
+  "name": "@rezics/films",
+  "private": true,
+  "type": "module",
+  "description": "REZICS product film storyboards, browser previews and batch rendering",
+  "repository": "github:rezics/films",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "preview": "node batch/batch.mjs --catalog",
+    "list": "node batch/batch.mjs --list",
+    "proof": "node batch/batch.mjs --proof --shape both",
+    "render": "node batch/batch.mjs",
+    "overview": "node batch/batch.mjs --overview --size 1080",
+    "render:all": "node batch/batch.mjs --shape both --jobs 3 && npm run overview",
+    "story": "node stories/page-68/render.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "playwright": "1.66.1"
+  }
+}
